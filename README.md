@@ -1,16 +1,16 @@
-# 🍳 Chef RAG v2 - Sistema Inteligente de Culinária
+# Chef RAG v2 - Sistema Inteligente de Culinária
 
 Um sistema avançado de assistente culinário que combina Inteligência Artificial, sistemas inspirados no LangChain/LangGraph, RAG (Retrieval-Augmented Generation) e análise de imagens para oferecer uma experiência culinária completa e personalizada.
 
-## ✨ Principais Funcionalidades
+## Principais Funcionalidades
 
-### 🧠 Sistemas Inteligentes (LangChain/LangGraph Inspired)
+###  Sistemas Inteligentes (LangChain/LangGraph Inspired)
 - **ChefAgent**: Agente inteligente com ferramentas especializadas
 - **ChefWorkflow**: Pipeline de processamento de 7 etapas
 - **SimpleRAGSystem**: Sistema RAG avançado para consultas inteligentes
 - **ChefMemory**: Gerenciamento de memória e contexto
 
-### 📱 Interfaces Múltiplas
+###  Interfaces Múltiplas
 - **Web Interface**: React/Vite moderna
 - **Mobile App**: React Native multiplataforma  
 - **API REST**: APIs completas para integração
